@@ -1,0 +1,11 @@
+@import 'tailwindcss';
+
+.card {
+    @apply w-[368px] bg-[#4a0909]  h-[230px] rounded-xs ;
+    border-radius: 20px;
+    display: flex;
+   
+}
+.btn{
+border-radius: 10px;
+}
